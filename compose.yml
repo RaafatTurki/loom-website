@@ -1,0 +1,14 @@
+services:
+  loom-website:
+    image: loom-website:latest
+    container_name: loom-website
+    build: .
+    restart: unless-stopped
+    expose:
+      - "80"
+    networks:
+      - proxy
+
+networks:
+  proxy:
+    external: true

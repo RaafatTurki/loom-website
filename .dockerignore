@@ -1,0 +1,15 @@
+.git
+.agents
+.codex
+.svelte-kit
+.vscode
+node_modules
+build
+
+.env
+.env.*
+
+Dockerfile
+compose.yml
+deploy
+README.md
